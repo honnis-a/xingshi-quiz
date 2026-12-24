@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# 临时/日志
+*.log
+
+# 原站抓取过程中的中间产物（保留关键证据，忽略大块渲染快照与日志）
+recon/body_noscript.html
+recon/offline_dom.html
+recon/dist_dom.html
+recon/dist_tamper_dom.html
+recon/tamper_dom.html
+recon/offline_home.png
+recon/script_2.js
+recon/chrome_err*.log
+recon/html2link_home.html
+recon/html2link_new.html
+recon/subdomain_404.html
+recon/h2l_headers.txt
+
+# 根目录副本在 docs/ 下已收录，避免重复
+/逆向报告.md
+/部署说明.md
